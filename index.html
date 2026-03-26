@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TheSodaShot.com Branch No.03 Pune</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <img src="images/logo.png" class="logo" />
+
+      <h1
+        data-en="🥤 TheSodaShot.com | Branch No.03 – Pune 🔥"
+        data-mr="🥤 TheSodaShot.com | शाखा क्र.०३ – पुणे 🔥"
+      >
+        🥤 TheSodaShot.com | Branch No.03 – Pune 🔥
+      </h1>
+
+      <p
+        data-en="Every sip, a new energy! ⚡"
+        data-mr="प्रत्येक घोटात, एक नवीन ऊर्जा! ⚡"
+      >
+        Every sip, a new energy! ⚡
+      </p>
+
+      <button id="langBtn" onclick="toggleLang()">🌐 Marathi</button>
+    </header>
+
+    <div
+      class="notice"
+      data-en="Order on WhatsApp • Pickup & Pay at Counter Only"
+      data-mr="व्हॉट्सॲपवर ऑर्डर करा • काउंटरवर घ्या व पैसे द्या"
+    >
+      Order on WhatsApp • Pickup & Pay at Counter Only
+    </div>
+
+    <!-- ✅ Customer Name -->
+    <section class="customerBox">
+      <h3 data-en="Enter Your Name" data-mr="तुमचे नाव लिहा">
+        Enter Your Name
+      </h3>
+      <input id="custName" placeholder="Customer Name..." />
+    </section>
+
+    <main>
+      <!-- ✅ Mojito Menu -->
+      <section>
+        <h2>🍃 Special Mojito (₹50)</h2>
+
+        <div class="slider" id="mojitoSlider">
+          <div class="card" onclick="addItem('Mint Mojito', 50, this)">
+            <img src="images/mojito-mint.jpg" />
+            <h3>Mint Mojito</h3>
+            <p>₹50</p>
+            <button class="addBtn">Add</button>
+          </div>
+
+          <div class="card" onclick="addItem('Blueberry Mojito', 50, this)">
+            <img src="images/mojito-blueberry.jpg" />
+            <h3>Blueberry Mojito</h3>
+            <p>₹50</p>
+            <button class="addBtn">Add</button>
+          </div>
+
+          <div class="card" onclick="addItem('Cocktail Mojito', 50, this)">
+            <img src="images/mojito-cocktail.jpg" />
+            <h3>Cocktail Mojito</h3>
+            <p>₹50</p>
+            <button class="addBtn">Add</button>
+          </div>
+
+          <div class="card" onclick="addItem('Red Guava Mojito', 50, this)">
+            <img src="images/mojito-guava.jpg" />
+            <h3>Red Guava Mojito</h3>
+            <p>₹50</p>
+            <button class="addBtn">Add</button>
+          </div>
+
+          <div class="card" onclick="addItem('Strawberry Mojito', 50, this)">
+            <img src="images/mojito-strawberry.jpg" />
+            <h3>Strawberry Mojito</h3>
+            <p>₹50</p>
+            <button class="addBtn">Add</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ✅ Soda Menu -->
+      <section>
+        <h2>🥤 Special Soda Shot (₹25)</h2>
+
+        <div class="slider" id="sodaSlider">
+          <div class="card" onclick="addItem('Jira Soda', 25, this)">
+            <img src="images/soda-jira.jpg" />
+            <h3>Jira Soda</h3>
+            <p>₹25</p>
+            <button class="addBtn">Add</button>
+          </div>
+
+          <div class="card" onclick="addItem('Hajma Khari Soda', 25, this)">
+            <img src="images/soda-hajma.jpg" />
+            <h3>Hajma Khari Soda</h3>
+            <p>₹25</p>
+            <button class="addBtn">Add</button>
+          </div>
+
+          <div class="card" onclick="addItem('Jamun Soda', 25, this)">
+            <img src="images/soda-jamun.jpg" />
+            <h3>Jamun Soda</h3>
+            <p>₹25</p>
+            <button class="addBtn">Add</button>
+          </div>
+
+          <div class="card" onclick="addItem('Kachi Keri Soda', 25, this)">
+            <img src="images/soda-keri.jpg" />
+            <h3>Kachi Keri Soda</h3>
+            <p>₹25</p>
+            <button class="addBtn">Add</button>
+          </div>
+
+          <div class="card" onclick="addItem('Blueberry Soda', 25, this)">
+            <img src="images/soda-blueberry.jpg" />
+            <h3>Blueberry Soda</h3>
+            <p>₹25</p>
+            <button class="addBtn">Add</button>
+          </div>
+
+          <div class="card" onclick="addItem('Pudina Soda', 25, this)">
+            <img src="images/soda-pudina.jpg" />
+            <h3>Pudina Soda</h3>
+            <p>₹25</p>
+            <button class="addBtn">Add</button>
+          </div>
+
+          <div class="card" onclick="addItem('Nimbu Soda', 25, this)">
+            <img src="images/soda-nimbu.jpg" />
+            <h3>Nimbu Soda</h3>
+            <p>₹25</p>
+            <button class="addBtn">Add</button>
+          </div>
+
+          <div class="card" onclick="addItem('Orange Soda', 25, this)">
+            <img src="images/soda-orange.jpg" />
+            <h3>Orange Soda</h3>
+            <p>₹25</p>
+            <button class="addBtn">Add</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ✅ Order Box -->
+      <section class="orderBox">
+        <h2>Your Order 🛒</h2>
+        <ul id="orderList"></ul>
+        <h3 id="total">Total ₹0</h3>
+
+        <button class="orderBtn" onclick="sendWhatsApp()">
+          ✅ Send Order on WhatsApp
+        </button>
+      </section>
+
+      <!-- ✅ QR Section -->
+      <section class="qrSection">
+        <a
+          target="_blank"
+          href="https://www.google.com/maps/search/?api=1&query=TheSodaShot.com+Pune"
+        >
+          <img src="images/google-review-qr.jpg" />
+          <p>⭐ Google Review</p>
+        </a>
+
+        <a
+          target="_blank"
+          href="https://www.instagram.com/thesodashot.com03?igsh=M3NjcHB4ZzVldDl5"
+        >
+          <img src="images/instagram-qr.jpg" />
+          <p>📸 Instagram</p>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <p
+        data-en="📍 Somnath Nagar Road, Wadgaon Sheri, Pune – 411014"
+        data-mr="📍 सोमनाथ नगर रोड, वडगाव शेरी, पुणे – 411014"
+      ></p>
+      <p>📞 Call Us: 9370207754</p>
+      <p>📸 @thesodashot.com03</p>
+
+      <hr />
+
+      <p>💼 Franchise: 8805588919 | 9325786434</p>
+      <p>@thesodashot.com01</p>
+    </footer>
+
+    <!-- ✅ Review Popup -->
+    <div id="reviewPopup" class="popup">
+      <div class="popupBox">
+        <h2>⭐ Enjoyed your drink?</h2>
+        <p>Please give us a Google Review ❤️</p>
+        <button onclick="openReview()">✅ Review Now</button>
+        <button onclick="closePopup()">Later</button>
+      </div>
+    </div>
+
+    <!-- Floating WhatsApp -->
+    <a class="waFloat" onclick="sendWhatsApp()">💬</a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
